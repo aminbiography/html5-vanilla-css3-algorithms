@@ -17,7 +17,8 @@
 
 ---
 
-===================<h1>HTML Algorithms, Structures, & Examples</h1>==================
+<h1>HTML Algorithms, Structures, & Examples</h1>
+
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -118,7 +119,8 @@
 </html>
 ```
 
-==========================<h1>HTML Attributes & Elements</h1>===============================
+<h1>HTML Attributes & Elements</h1>
+
 ```
 <!DOCTYPE html>
 <html lang="en">
