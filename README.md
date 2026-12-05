@@ -1,4 +1,4 @@
-# Repository No. 01
+<h1 align="center">Repository No. 01</h1>
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/aminbiography/html5-vanilla-css3-algorithms/refs/heads/main/backup/HTML5.png" alt="HTML5 Logo" width="100">
