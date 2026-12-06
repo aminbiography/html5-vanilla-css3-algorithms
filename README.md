@@ -1,5 +1,9 @@
-<h1 align="center">aminbiograph | Repository No. 01</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-01-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 01">
+  <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-purple?style=for-the-badge" alt="PDF Design to Code">
+</p>
 
+---
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/aminbiography/html5-vanilla-css3-algorithms/refs/heads/main/backup/HTML5.png" alt="HTML5 Logo" width="100">
